@@ -1,0 +1,19 @@
+{
+  "name": "chatgpt-1c-8digital",
+  "version": "1.0.0",
+  "description": "ChatGPT + 1С от 8 Digital: данные 1С в приложении ChatGPT (Codex) через OData, только чтение, SSH-туннель",
+  "scripts": {
+    "test": "node tests/run-tests.mjs",
+    "build": "python build.py"
+  },
+  "keywords": [],
+  "author": "8 Digital (Максим Драница); основано на 1c-chatgpt-connector Ивана Дробитько",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.31.0",
+    "ssh2": "^1.17.0",
+    "zod": "^4.6.5"
+  },
+  "type": "module",
+  "private": true
+}

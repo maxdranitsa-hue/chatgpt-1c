@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
+<style>
+:root { --bg:#F4F4F2; --ink:#141414; --red:#E3120B; --dim:#5C5C5C; --line:#E0E0DC; }
+* { box-sizing:border-box; margin:0; }
+body { width:1600px; height:540px; background:var(--bg); color:var(--ink); font-family:'Manrope',system-ui,sans-serif; display:flex; overflow:hidden; position:relative; }
+.left { flex:1; padding:52px 20px 52px 80px; display:flex; flex-direction:column; justify-content:space-between; }
+.logo { height:84px; width:auto; margin:-14px 0 -14px -18px; }
+.tag { font-size:20px; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:var(--dim); margin-top:26px; }
+h1 { font-size:104px; line-height:1.0; font-weight:800; letter-spacing:-0.035em; margin-top:14px; }
+h1 .plus { color:var(--red); }
+.sub { font-size:29px; line-height:1.35; margin-top:20px; max-width:700px; color:#2A2A2A; }
+.chips { display:flex; gap:12px; flex-wrap:wrap; }
+.chip { font-size:20px; font-weight:700; background:#fff; border:1px solid var(--line); border-radius:999px; padding:8px 20px; }
+.chip.r { background:var(--ink); color:#fff; border-color:var(--ink); }
+.right { width:620px; padding:52px 72px 52px 0; display:flex; align-items:center; }
+.card { width:100%; background:#fff; border:1px solid var(--line); border-radius:28px; padding:26px; display:flex; flex-direction:column; gap:14px; box-shadow:0 24px 60px rgba(20,20,20,.10); }
+.q { align-self:flex-end; background:var(--ink); color:#fff; border-radius:20px 20px 4px 20px; padding:12px 18px; font-size:20px; font-weight:600; }
+.a { font-size:19px; }
+.a .h { font-size:15px; font-weight:700; letter-spacing:.06em; text-transform:uppercase; color:var(--dim); margin-bottom:6px; }
+.row { display:flex; justify-content:space-between; gap:12px; padding:9px 0; border-bottom:1px solid var(--line); font-variant-numeric:tabular-nums; }
+.row:last-child { border-bottom:0; }
+.row b { font-weight:800; }
+.row .d { color:var(--red); font-weight:700; }
+.ro { font-size:15px; color:var(--dim); }
+</style></head>
+<body>
+  <div class="left">
+    <div>
+      <img class="logo" src="../img/8digital.png" alt="">
+      <div class="tag">Открытый код · только чтение · бесплатно</div>
+      <h1>ChatGPT <span class="plus">+</span> 1С</h1>
+      <div class="sub">Спросите о своей 1С обычными словами: продажи, склад, долги клиентов. Ответ из живой базы, без выгрузок в Excel.</div>
+    </div>
+    <div class="chips"><span class="chip r">Windows и Mac</span><span class="chip">ChatGPT, раздел Codex</span><span class="chip">OData</span><span class="chip">MIT</span></div>
+  </div>
+  <div class="right">
+    <div class="card">
+      <div class="q">Что закончится на складе за две недели?</div>
+      <div class="a">
+        <div class="h">Хватит на</div>
+        <div class="row"><span>Кабель ВВГнг 3×2,5</span><b class="d">4 дня</b></div>
+        <div class="row"><span>Автомат 16А, 1P</span><b class="d">6 дней</b></div>
+        <div class="row"><span>Розетка двойная, белая</span><b>11 дней</b></div>
+        <div class="row"><span>Гофра 20 мм</span><b>13 дней</b></div>
+      </div>
+      <div class="ro">Пример на вымышленных данных. Коннектор ничего не меняет в 1С.</div>
+    </div>
+  </div>
+</body></html>
